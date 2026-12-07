@@ -3,7 +3,6 @@ import "fmt"
 func main() {
 	var n int
 	fmt.Scan(&n)
-
 	jumlah := 0
 	for {
 		jumlah++
