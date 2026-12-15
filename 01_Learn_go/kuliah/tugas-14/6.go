@@ -1,7 +1,5 @@
 package main
-
 import "fmt"
-
 func main() {
 	var K int
 	fmt.Print("Nilai K = ")
